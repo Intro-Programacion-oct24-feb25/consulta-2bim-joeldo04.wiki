@@ -3,14 +3,13 @@
 La recursividad es un concepto fundamental en la programación que se refiere a la capacidad de una función para llamarse a sí misma durante su ejecución. Este enfoque permite resolver problemas complejos dividiéndolos en subproblemas más simples y manejables, que a su vez pueden resolverse aplicando la misma técnica. La recursividad es especialmente útil en situaciones donde un problema puede descomponerse en instancias más pequeñas del mismo problema.
 Características de la Recursividad
 
-![image](https://github.com/user-attachments/assets/7a0d2563-8018-475b-ba14-a3b0edb3645a)
-
-
 **1. Caso Base:** Es la condición que detiene la recursión. Sin un caso base, la función se llamaría a sí misma indefinidamente, lo que llevaría a un desbordamiento de pila (stack overflow). El caso base proporciona una solución directa para el problema más simple.
 
 **2. Caso Recursivo:** Es la parte de la función donde se realiza la llamada a sí misma, pero con un problema más pequeño o simplificado. El objetivo es acercarse gradualmente al caso base.
 
 **3. Pila de Llamadas:** Cada vez que una función se llama a sí misma, se agrega una nueva instancia de esa función a la pila de llamadas. Esto consume memoria, por lo que es importante asegurarse de que la recursión no sea demasiado profunda.
+
+![image](https://github.com/user-attachments/assets/7a0d2563-8018-475b-ba14-a3b0edb3645a)
 
 ## Ventajas de la Recursividad
 1.	**Simplicidad:** La recursividad puede hacer que el código sea más fácil de entender y escribir, especialmente para problemas que tienen una estructura recursiva natural, como los árboles o las secuencias matemáticas.
